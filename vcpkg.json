@@ -1,0 +1,30 @@
+{
+  "name": "container-distribution-framework",
+  "version-string": "4.0.0",
+  "description": "SKSE framework for dynamically modifying container inventories based on rules.",
+  "homepage": "https://github.com/SeaSparrowOG/LeveledItemCrashPrevention/blob/main/vcpkg.json",
+  "license": "GPL-3.0",
+  "dependencies": [
+    "boost-stl-interfaces",
+    "clib-misc",
+    "clib-util",
+    {
+      "name": "commonlib-shared",
+      "features": [
+        "ini"
+      ]
+    },
+    "fmt",
+    "rsm-binary-io",
+    "simpleini",
+    "spdlog",
+    "xbyak"
+  ],
+  "builtin-baseline": "ba33ef1a2fb3c6519e819cd767bb8fd1677f1323",
+  "overrides": [
+    {
+      "name": "xbyak",
+      "version": "7.23.1"
+    }
+  ]
+}
